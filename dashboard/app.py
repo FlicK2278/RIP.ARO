@@ -146,13 +146,21 @@ def main() -> None:
             st.plotly_chart(fig3, use_container_width=True)
 
         st.subheader("Downstream Impact (RPI Explainability)")
-        impacts = downstream_impacts_for_supplier(
-            selected, mdi_score=float(last["mdi_score"]), deps_path=DEPS_JSON
-        )
-        if impacts:
-            st.dataframe(pd.DataFrame(impacts), use_container_width=True, hide_index=True)
+
+        selected = st.selectbox("Supplier", latest["supplier"].tolist(), index=0)
+
+        if selected is not None:
+            impacts = downstream_impacts_for_supplier(
+                supplier=selected,
+                mdi_score=float(last["mdi_score"]),
+                deps_path=DEPS_JSON,
+            )
+            if impacts:
+                st.dataframe(pd.DataFrame(impacts), use_container_width=True, hide_index=True)
+            else:
+                st.info("No downstream dependencies found for this supplier in `data/dependencies.json`.")
         else:
-            st.info("No downstream dependencies found for this supplier in `data/dependencies.json`.")
+            st.info("No supplier selected.")
 
     with tabs[2]:
         st.subheader("Action Recommender")
