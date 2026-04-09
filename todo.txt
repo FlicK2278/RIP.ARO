@@ -1,0 +1,19 @@
+# RIP.ARO — MVP TODOs
+
+## Ship (must-have)
+- [ ] Generate synthetic dataset: 90 days × 5 suppliers, drift starts Day 50 for Supplier_B (`data/synthetic_generator.py`)
+- [ ] Feature extraction: rolling means/std + deltas (`pipeline/feature_extractor.py`)
+- [ ] Baseline deviation scoring (first 30 days) (`pipeline/baseline_engine.py`)
+- [ ] Isolation Forest anomaly detection per supplier (`pipeline/anomaly_detector.py`)
+- [ ] TDV engine (trend velocity, 0–100) (`risk_engine/temporal_drift.py`)
+- [ ] MDI engine (0–100 with 40/40/20 weights) + bands (`risk_engine/mdi_engine.py`)
+- [ ] RPI engine (dependency cascade) (`risk_engine/risk_propagation.py`)
+- [ ] Action recommender (top 3 actions + ROI) (`risk_engine/action_recommender.py`)
+- [ ] Orchestrator writes `data/risk_daily.csv`, `data/risk_latest.csv`, `data/actions_latest.csv` (`analyze.py`)
+- [ ] Streamlit dashboard tabs: Risk Overview / Supplier Deep Dive / Action Recommender (`dashboard/app.py`)
+
+## Validate (demo readiness)
+- [ ] Supplier_B shows rising TDV/MDI after Day 50
+- [ ] MDI bands match: Stable / Drift / Micro-Disruption / High Risk / Critical
+- [ ] Dashboard loads and charts render
+

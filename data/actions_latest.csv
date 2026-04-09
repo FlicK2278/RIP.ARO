@@ -1,0 +1,7 @@
+supplier,mdi_score,action,estimated_cost_usd,expected_mdi_reduction,roi
+Supplier_B,59.49,Shift 30–50% volume to alternate supplier (reduce exposure),8000,25.0,3.12
+Supplier_B,59.49,Prioritize downstream protection: dual-source critical BOM items,15000,20.0,1.33
+Supplier_A,20.35,Continue monitoring; no immediate intervention required,0,0.0,0.0
+Supplier_D,16.48,Continue monitoring; no immediate intervention required,0,0.0,0.0
+Supplier_C,13.55,Continue monitoring; no immediate intervention required,0,0.0,0.0
+Supplier_E,10.36,Continue monitoring; no immediate intervention required,0,0.0,0.0

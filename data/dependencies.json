@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    "Supplier_A",
+    "Supplier_B",
+    "Supplier_C",
+    "Supplier_D",
+    "Supplier_E"
+  ],
+  "edges": [
+    {
+      "from": "Supplier_A",
+      "to": "Supplier_B",
+      "weight": 0.2
+    },
+    {
+      "from": "Supplier_B",
+      "to": "Supplier_C",
+      "weight": 0.5
+    },
+    {
+      "from": "Supplier_B",
+      "to": "Supplier_D",
+      "weight": 0.3
+    },
+    {
+      "from": "Supplier_C",
+      "to": "Supplier_E",
+      "weight": 0.4
+    }
+  ],
+  "version": 1
+}
